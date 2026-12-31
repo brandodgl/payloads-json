@@ -18,6 +18,15 @@
       "description": "YouTube Music en la rueda de radio de GTA VI (PS5 con jailbreak), en un solo ELF junto con ps5debug-NG, el generador de cuadros, un Mod Menu y Spotless",
       "last_update": "29.12.2026",
       "version": "v4.3"
+    },
+    {
+      "name": "PS5 VI QSSR",
+      "filename": "VI.QSSR.elf",
+      "url": "https://github.com/Clippy95/VI.QSSR/releases/download/b12/VI.QSSR.elf",
+      "source": "https://github.com/Clippy95/VI.QSSR/releases",
+      "description": "Añade QSSR (Quick Spectral Super Resolution) a Grand Theft Auto VI.",
+      "last_update": "31.12.2026",
+      "version": "b12"
     }
   ]
 }
